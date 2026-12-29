@@ -1,0 +1,23 @@
+name: osmosis
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: productivity
+  tags:
+    - productivity
+    - crm
+    - operations
+    - workspace
+    - remote
+about:
+  title: OSMOSIS
+  description: Self-building business workspace over Streamable HTTP with OAuth 2.1, PKCE, and CIMD. Query customers, jobs, quotes, invoices, rentals, custom lists, and files, and prepare changes for human approval.
+  icon: https://serviceroad.ca/osmosis/assets/apple-touch-icon.png
+remote:
+  transport_type: streamable-http
+  url: https://app.serviceroad.ca/mcp/v1
+oauth:
+  - provider: osmosis
+    secret: osmosis.personal_access_token
+    env: OSMOSIS_PERSONAL_ACCESS_TOKEN
